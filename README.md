@@ -4,7 +4,7 @@
 
 <h1 align="center">Daniel Patterson</h1>
 <h3 align="center">Healthcare Revenue Cycle &amp; Financial Analytics</h3>
-<p align="center"><b>Healthcare Revenue Cycle Analytics &middot; Reporting Automation &middot; Statistical Analysis</b></p>
+<p align="center"><b>Business Process Analyst III, Encompass Health</b> &middot; Tampa, FL<br>SQL &middot; R &middot; Python &middot; Power BI &middot; Reporting Automation &middot; Statistical Analysis</p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/daniel-patterson-b03a5718b"><img src="https://img.shields.io/badge/LinkedIn-Connect-1B365D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -22,9 +22,9 @@
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-<p align="center"><i>I build automated reporting pipelines and operational dashboards for healthcare revenue cycle teams,<br>and run independent analysis on public health and safety datasets.</i></p>
+<p align="center"><i>I design automated reporting pipelines, reconciliations and operational dashboards for healthcare revenue cycle<br>and finance teams, and conduct independent analysis on public healthcare and safety datasets.</i></p>
 
-<p align="center"><b>M.S. Analytics, Georgia Tech</b> &middot; Computational Data Analytics track &middot; Expected December 2028</p>
+<p align="center"><b>M.S. Analytics, Georgia Institute of Technology</b> (Computational Data Analytics, expected December 2028) &middot; <b>B.A. Economics and Econometrics, University of South Florida</b></p>
 
 ---
 
@@ -32,6 +32,8 @@
 
 | Project | What it does | Deliverable |
 |:---|:---|:---|
+| **Cash Posting Reconciliation** | Multi-pass deposit-to-posting matching with exceptions routed by owner and validation checks gating every render (synthetic data) | [View report](https://danielpatterson1.github.io/cash-posting-reconciliation/) · [Code](https://github.com/danielpatterson1/cash-posting-reconciliation) |
+| **Aged Trial Balance Dashboard** | Discharge-to-payment AR view with a reason and next step for every open balance (synthetic data) | [View dashboard](https://danielpatterson1.github.io/healthcare-atb-dashboard/) · [Code](https://github.com/danielpatterson1/healthcare-atb-dashboard) |
 | **Medicare Payment Variability** | Benchmarks 2,845 providers against DRG-level peer norms to flag where charges and payments decouple | [View dashboard](Healthcare_Revenue_Leakage_Recovery_Model.html) |
 | **U.S. Healthcare Cost & Efficiency** | Traces six decades of national spending, payer mix shifts, and where the cost growth actually sits | [View dashboard](U.S._Healthcare_Dashboard.html) |
 | **Tesla Fatal Crash Involvement** | Tests an adverse-weather safety hypothesis against 37,654 fatal crashes, and shows why it fails | [View report](./tesla-report.html) |
@@ -40,7 +42,7 @@
 
 ---
 
-## 💵 Medicare Payment Variability
+## Medicare Payment Variability
 
 ### Revenue Leakage Detection Model
 
@@ -78,7 +80,7 @@ This model separates the two. It benchmarks **2,845 providers** against DRG-leve
 
 ---
 
-## 🏥 U.S. Healthcare Cost, Payments, and Efficiency
+## U.S. Healthcare Cost, Payments, and Efficiency
 
 <p>
 <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R">
@@ -112,7 +114,7 @@ The finding that reframes the rest: decomposing growth shows that **higher cost 
 
 ---
 
-## 🚗 Tesla Fatal Crash Involvement
+## Tesla Fatal Crash Involvement
 
 ### Geography, Weather, and Exposure · NHTSA FARS 2023
 
@@ -142,14 +144,14 @@ Tests whether Tesla vehicles are disproportionately involved in fatal crashes du
 
 ---
 
-## 🧾 Work Wins & Case Studies
+## Work Wins & Case Studies
 
 Production analytics work, summarized without proprietary figures. Specifics available on request.
 
 - **Enterprise cash reconciliation platform.** Reconciles deposits against posting activity at a 98.5% match rate across roughly a billion dollars in annual volume. Surfaced a multi-million-dollar auto-posting break that manual review had not caught.
 - **Bad debt write-off reporting program.** Parameterized pipeline generating facility-level dashboards across 170+ hospitals from a single source file, extended into a region-level roll-up for Regional Controllers.
-- **Duplicate payment detection.** Identified duplicate payment exposure at roughly 99% precision and drove a ~60% month-over-month reduction through payer and day-trend root cause analysis.
-- **Due Diligence write-off automation.** Automated Medicaid, BCBS, and QMB workflows supporting seven figures in substantiated write-offs within the first month of deployment.
+- **Duplicate payment detection.** Identified duplicate payment exposure at roughly 99% precision, drove a ~60% month-over-month reduction through payer and day-trend root cause analysis, and rebuilt the review as a DuckDB-backed analytics platform with full history.
+- **Due diligence write-off automation.** Automated Medicaid, BCBS and QMB workflows that have identified more than $1M in substantiated write-off value, each validated account by account.
 - **Underperformers reporting.** All-facility and team-level scorecards used by operations leadership.
 - **Credit balance and Medicaid AR reporting suite.** Recurring operational reporting with scheduled distribution.
 
@@ -157,13 +159,13 @@ Production analytics work, summarized without proprietary figures. Specifics ava
 
 ---
 
-## 🛠 Technical Stack
+## Technical Stack
 
 | Area | Tools |
 |:---|:---|
 | **Languages** | R, Python, SQL |
-| **Data** | DuckDB, SQL Server, dplyr, pandas |
-| **Reporting** | Quarto, RMarkdown, flexdashboard, ggplot2, plotly |
+| **Data** | DuckDB, SQL Server, Parquet/Arrow, dplyr, pandas |
+| **Reporting & BI** | Power BI, Quarto, RMarkdown, flexdashboard, ggplot2, plotly, Excel/VBA |
 | **Statistics** | Logistic regression, hypothesis testing, power analysis, uncertainty quantification |
 | **Workflow** | Git, parameterized pipelines, automated scheduling |
 
