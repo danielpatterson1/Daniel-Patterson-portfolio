@@ -32,12 +32,12 @@
 
 | Project | What it does | Deliverable |
 |:---|:---|:---|
-| **Cash Posting Reconciliation** | Multi-pass deposit-to-posting matching with exceptions routed by owner and validation checks gating every render (synthetic data) | [View report](https://danielpatterson1.github.io/cash-posting-reconciliation/) · [Code](https://github.com/danielpatterson1/cash-posting-reconciliation) |
-| **Aged Trial Balance Dashboard** | Discharge-to-payment AR view with a reason and next step for every open balance (synthetic data) | [View dashboard](https://danielpatterson1.github.io/healthcare-atb-dashboard/) · [Code](https://github.com/danielpatterson1/healthcare-atb-dashboard) |
-| **Medicare Payment Variability** | Benchmarks 2,845 providers against DRG-level peer norms to flag where charges and payments decouple | [View dashboard](Healthcare_Revenue_Leakage_Recovery_Model.html) |
-| **U.S. Healthcare Cost & Efficiency** | Traces six decades of national spending, payer mix shifts, and where the cost growth actually sits | [View dashboard](U.S._Healthcare_Dashboard.html) |
-| **Tesla Fatal Crash Involvement** | Tests an adverse-weather safety hypothesis against 37,654 fatal crashes, and shows why it fails | [View report](./tesla-report.html) |
-| **Work Wins & Case Studies** | Production analytics at enterprise scale | [View write-ups](./Work-wins.html) |
+| **Cash Posting Reconciliation** | Three pass deposit to posting matching with exceptions routed by owner and validation checks gating every render (synthetic data) | [View report](https://danielpatterson1.github.io/cash-posting-reconciliation/) · [Code](https://github.com/danielpatterson1/cash-posting-reconciliation) |
+| **Aged Trial Balance Dashboard** | Discharge to payment AR view with a reason and next step for every open balance (synthetic data) | [View dashboard](https://danielpatterson1.github.io/healthcare-atb-dashboard/) · [Code](https://github.com/danielpatterson1/healthcare-atb-dashboard) |
+| **Medicare Payment Variability** | Benchmarks 2,845 providers against DRG level peer norms to flag where charges and payments decouple | [View dashboard](Healthcare_Revenue_Leakage_Recovery_Model.html) |
+| **U.S. Healthcare Cost & Efficiency** | Traces six decades of national spending, payer mix shifts, and where cost growth concentrates | [View dashboard](U.S._Healthcare_Dashboard.html) |
+| **Tesla Fatal Crash Involvement** | Tests an adverse weather safety hypothesis against 37,654 fatal crashes, and shows why it fails | [View report](./tesla-report.html) |
+| **Work Wins & Case Studies** | Production analytics at enterprise scale | [View case studies](./Work-wins.html) |
 | **About Me** | Background and technical stack | [Read more](./About.html) |
 
 ---
@@ -54,9 +54,9 @@
 <img src="https://img.shields.io/badge/Outlier_Detection-1B365D?style=flat-square" alt="Outlier Detection">
 </p>
 
-Hospitals billing the same DRG do not get paid the same way. Some of that spread is legitimate: case mix, wage index, teaching status, outlier payments. Some of it is not, and the difference is where payment integrity teams make their money.
+Hospitals billing the same DRG do not get paid the same way. Some of that spread is legitimate: case mix, wage index, teaching status, outlier payments. Some of it is not, and identifying the difference is the core work of payment integrity review.
 
-This model separates the two. It benchmarks **2,845 providers** against DRG-level peer norms, measures how far each provider's charge-to-payment relationship departs from its comparison group, and ranks the resulting gaps so the largest and most anomalous rise to the top of a work queue.
+This model separates the two. It benchmarks **2,845 providers** against DRG level peer norms, measures how far each provider's charge to payment relationship departs from its comparison group, and ranks the resulting gaps so the largest and most anomalous rise to the top of a work queue.
 
 | Providers benchmarked | Variance exposure identified | Concentration |
 |:---:|:---:|:---:|
@@ -66,13 +66,13 @@ This model separates the two. It benchmarks **2,845 providers** against DRG-leve
 
 | Step | What it does |
 |:---|:---|
-| DRG-level peer grouping | Compares each provider only against hospitals billing the same procedure, so case mix does not masquerade as anomaly |
-| Charge-to-payment decoupling | Measures where submitted charges and realized Medicare payments move independently rather than together |
+| DRG level peer grouping | Compares each provider only against hospitals billing the same procedure, so case mix does not masquerade as anomaly |
+| Charge to payment decoupling | Measures where submitted charges and realized Medicare payments move independently rather than together |
 | Variance decomposition | Separates spread that DRG and provider characteristics explain from spread that they do not |
 | Outlier ranking | Scores and sorts providers by departure from peer norm, producing a prioritized review list |
-| Concentration analysis | Establishes that exposure is heavily top-loaded rather than evenly spread, which is what makes it actionable |
+| Concentration analysis | Establishes that exposure is heavily top loaded rather than evenly spread, which is what makes it actionable |
 
-> **On what exposure means.** Exposure is a screening signal that flags where payment patterns diverge from peer norms. It is not a recovery estimate. Converting any share of it into recoverable revenue would require claim-level adjudication data the public files do not contain. The value of the model is triage: it tells you which 10 providers to look at first out of 2,845, not what you will collect.
+> **On what exposure means.** Exposure is a screening signal that flags where payment patterns diverge from peer norms. It is not a recovery estimate. Converting any share of it into recoverable revenue would require claim level adjudication data the public files do not contain. The value of the model is triage: it tells you which 10 providers to look at first out of 2,845, not what you will collect.
 
 **Why it matters.** This is the same shape of problem payment integrity vendors and payer SIU teams solve daily. The exercise here was building the screening layer end to end on public data, including the discipline of labeling the output as a lead list rather than a recovery forecast.
 
@@ -90,11 +90,11 @@ This model separates the two. It benchmarks **2,845 providers** against DRG-leve
 <img src="https://img.shields.io/badge/Interactive-1B365D?style=flat-square" alt="Interactive">
 </p>
 
-The United States spends more per person on healthcare than any comparable country and does not get proportionally more health for it. That sentence gets repeated constantly and explains very little on its own. This dashboard takes it apart, using the CMS National Health Expenditure Accounts.
+The United States spends more per person on healthcare than any comparable country and does not get proportionally more health for it. The observation is widely cited but explains little on its own. This dashboard examines it in detail using the CMS National Health Expenditure Accounts.
 
 | Annual national spending | Share of GDP | Publicly funded |
 |:---:|:---:|:---:|
-| **$5T+** | **~18%** | **~1/3** |
+| **$5T+** | **about 18%** | **about one third** |
 
 The finding that reframes the rest: decomposing growth shows that **higher cost per person, not population growth, drives most of the increase**. That redirects the question from demographics to unit cost. Spending per person has also grown faster than GDP per capita, which is the affordability gap and the part that compounds.
 
@@ -104,8 +104,8 @@ The finding that reframes the rest: decomposing growth shows that **higher cost 
 |:---|:---|
 | Spending trends | How has national health expenditure grown over time in absolute terms, per capita, and as a share of GDP? |
 | Category breakdown | How much goes to hospital care, physician and clinical services, prescription drugs, and administration? |
-| Payer mix | How has the split between Medicare, Medicaid, private insurance, and out-of-pocket spending shifted? |
-| Growth decomposition | Which categories are accelerating, which have flattened, and where is the compounding actually happening? |
+| Payer mix | How has the split between Medicare, Medicaid, private insurance, and out of pocket spending shifted? |
+| Growth decomposition | Which categories are accelerating, which have flattened, and where is growth compounding? |
 | Efficiency measures | Where does spending growth outpace the growth in services delivered? |
 
 > **On what this data can and cannot show.** The NHEA measures dollars, not health. Nothing here supports a claim about whether the spending buys value, only about where it goes. The efficiency views compare spending growth against population and income growth, which is a useful proxy rather than a productivity measure.
@@ -134,11 +134,11 @@ Tests whether Tesla vehicles are disproportionately involved in fatal crashes du
 | Method | Purpose |
 |:---|:---|
 | Logistic regression, state fixed effects | Separates a weather signal from fleet geography |
-| Single-state sensitivity check | Holds climate and road network constant by construction |
+| Single state sensitivity check | Holds climate and road network constant by construction |
 | Wilson score intervals | "Above baseline" means resolvable, not just numerically different |
 | Minimum detectable effect | Bounds the null instead of leaving it ambiguous |
-| Model-year hardware split | Tests the camera-only mechanism claim on its own terms |
-| Inline-generated figures | No number in the prose can drift from the code behind it |
+| Model year hardware split | Tests the camera only mechanism claim on its own terms |
+| Inline generated figures | No number in the prose can drift from the code behind it |
 
 **[Read the full report →](./tesla-report.html)**
 
@@ -146,16 +146,16 @@ Tests whether Tesla vehicles are disproportionately involved in fatal crashes du
 
 ## Work Wins & Case Studies
 
-Production analytics work, summarized without proprietary figures. Specifics available on request.
+Production analytics work, summarized without proprietary figures. Further detail is available on request.
 
-- **Enterprise cash reconciliation platform.** Reconciles deposits against posting activity at a 98.5% match rate across roughly a billion dollars in annual volume. Surfaced a multi-million-dollar auto-posting break that manual review had not caught.
-- **Bad debt write-off reporting program.** Parameterized pipeline generating facility-level dashboards across 170+ hospitals from a single source file, extended into a region-level roll-up for Regional Controllers.
-- **Duplicate payment detection.** Identified duplicate payment exposure at roughly 99% precision, drove a ~60% month-over-month reduction through payer and day-trend root cause analysis, and rebuilt the review as a DuckDB-backed analytics platform with full history.
-- **Due diligence write-off automation.** Automated Medicaid, BCBS and QMB workflows that have identified more than $1M in substantiated write-off value, each validated account by account.
-- **Underperformers reporting.** All-facility and team-level scorecards used by operations leadership.
+- **Enterprise cash reconciliation platform.** Reconciles deposits against posting activity at a 98.5% match rate across roughly a billion dollars in annual volume. Surfaced a multimillion dollar auto posting break that manual review had not caught.
+- **Bad debt write off reporting program.** Parameterized pipeline generating facility level dashboards across 170+ hospitals from a single source file, extended into a regional rollup for Regional Controllers.
+- **Duplicate payment detection.** Identified duplicate payment exposure at roughly 99% precision, drove a about 60% month over month reduction through payer and day trend root cause analysis, and rebuilt the review as a DuckDB backed analytics platform with full history.
+- **Due diligence write off automation.** Automated Medicaid, BCBS and QMB workflows that have identified more than $1M in substantiated write off value, each validated account by account.
+- **Underperformers reporting.** All facility and team level scorecards used by operations leadership.
 - **Credit balance and Medicaid AR reporting suite.** Recurring operational reporting with scheduled distribution.
 
-**[Full write-ups →](./Work-wins.html)**
+**[Full case studies →](./Work-wins.html)**
 
 ---
 
