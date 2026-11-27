@@ -4,7 +4,7 @@
 
 # Daniel Patterson
 
-### Business Process Analyst III
+### Healthcare Revenue Cycle & Financial Analytics
 **Analytics Automation · Operational Reporting · Statistical Analysis**
 
 <a href="./"><img src="https://img.shields.io/badge/←_Back_to_Portfolio-1B365D?style=for-the-badge" alt="Back to portfolio"></a>

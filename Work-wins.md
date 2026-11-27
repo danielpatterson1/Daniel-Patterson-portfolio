@@ -232,7 +232,7 @@ Beyond individual reports, a few things that outlast any one deliverable.
 
 I authored the business process team report layout standard, a reusable template the team has adopted across analyst work, and created the document audit guidelines that serve as a reference for audit procedure consistency. I also produced a 15-document technical package covering the full automated reporting portfolio, establishing reproducibility and handoff standards for the function.
 
-I am currently onboarding and mentoring an analytics intern on audit procedures, cash posting review, and account resolution.
+I onboarded and mentored an analytics intern on audit procedures, cash posting review, and account resolution.
 
 **Speaking.** Delivered two back-to-back presentations to groups of 50+ team members covering analytical findings, operational exposure, and workflow recommendations, both including live dashboard walkthroughs and Q&A with managers and senior staff. Completed a Train-the-Trainer program and delivered a 30-minute workflow-improvement presentation shared across leadership.
 

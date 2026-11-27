@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Daniel Patterson</h1>
-<h3 align="center">Business Process Analyst III</h3>
+<h3 align="center">Healthcare Revenue Cycle &amp; Financial Analytics</h3>
 <p align="center"><b>Healthcare Revenue Cycle Analytics &middot; Reporting Automation &middot; Statistical Analysis</b></p>
 
 <p align="center">
